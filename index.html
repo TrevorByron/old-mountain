@@ -1102,8 +1102,8 @@
     }
     .day-row {
       display: grid;
-      grid-template-columns: 80px 1fr;
-      gap: 0;
+      grid-template-columns: minmax(160px, 22%) minmax(0, 1fr);
+      gap: 40px;
       border-top: 1px solid rgba(26, 26, 20, 0.12);
       padding: 28px 0;
       align-items: start;
@@ -1111,11 +1111,14 @@
     .day-row:last-child { border-bottom: 1px solid rgba(26, 26, 20, 0.12); }
     .day-num {
       font-family: 'Chainprinter', monospace;
-      font-size: 0.68rem;
-      letter-spacing: 0.15em;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--gold);
-      padding-top: 4px;
+      padding-top: 2px;
+    }
+    .day-content {
+      max-width: 640px;
     }
     .day-title {
       font-size: 1.1rem;
@@ -1129,6 +1132,27 @@
       color: rgba(26, 26, 20, 0.55);
       line-height: 1.5;
     }
+    .day-desc + .day-desc { margin-top: 12px; }
+    .day-overnight {
+      font-family: 'Chainprinter', monospace;
+      font-size: 0.62rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 16px;
+    }
+    .day-note {
+      font-size: 0.82rem;
+      color: rgba(26, 26, 20, 0.45);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+    .day-note a {
+      color: var(--gold);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .day-note a:hover { opacity: 0.8; }
 
     /* Lodge gallery */
     .gallery-meta {
@@ -2059,7 +2083,8 @@
       }
       .itinerary-header { grid-template-columns: 1fr; gap: 32px; padding: 0 32px 60px; }
       .itinerary-days { padding: 0 32px; }
-      .day-row { grid-template-columns: 60px 1fr; }
+      .day-row { grid-template-columns: minmax(112px, 26%) minmax(0, 1fr); gap: 24px; }
+      .day-content { max-width: none; }
       .lodge-item { display: flex; flex-direction: column; min-width: 0; }
       .lodge-panel {
         grid-column: auto;
@@ -2253,7 +2278,7 @@
       #manifesto, #itinerary, #pricing, #custom-itinerary, #contact { padding: 80px 0; }
       .manifesto-inner, .itinerary-header, .pricing-inner, .contact-inner { padding: 0 24px; }
       .itinerary-subnote { margin-bottom: 24px; }
-      .day-row { column-gap: 8px; }
+      .day-row { column-gap: 16px; grid-template-columns: minmax(96px, 30%) minmax(0, 1fr); }
       .itinerary-days { padding: 0 24px; }
       .lodge-item.open .lodge-panel { max-height: 460px; }
       .lodge-panel .gallery-photo { height: 260px; }
@@ -2524,7 +2549,7 @@
       </h2>
       <div class="itinerary-desc reveal reveal-delay-2">
         <p>This journey reflects what we love most about Africa: being out in it up close, on the ground, under the stars, and falling asleep to the sounds beyond the tent. It also celebrates Africa's beauty from extraordinary, deeply comfortable places.<br><br>We'll be partnering with Dorobo Safaris, our primary on the ground operator, because they are rooted in this landscape and lead with a rare balance of expertise, respect for local communities, and genuinely soulful guiding. Together, we've curated the full spectrum - from tented walking experiences and community connection in the Manyara ecosystem to epic lodges, vast vistas, and unforgettable sundowners - so guests feel the true breadth of Africa.</p>
-        <p class="itinerary-subnote">Itinerary 1 — high season only (October 2027 departure). Specific itinerary details are subject to change based on availability, travel dates, and group size.</p>
+        <p class="itinerary-subnote">Specific itinerary details are subject to change based on availability, travel dates, and group size.</p>
       </div>
     </div>
 
@@ -2532,78 +2557,61 @@
       <div class="day-row reveal">
         <span class="day-num">Day 01</span>
         <div class="day-content">
-          <p class="day-title">Arrival into Arusha</p>
-          <p class="day-desc">International arrival, transfer and settle in. Your African adventure begins tonight.</p>
+          <p class="day-title">Arrival into Tanzania</p>
+          <p class="day-desc">A Dorobo driver will meet you at the airport and transfer you to your accommodation on the outskirts of Arusha City for the night. Settle in, breathe the African air, and let the journey begin.</p>
+          <p class="day-overnight">Overnight: Tumbili Lodge · 1 Night</p>
         </div>
       </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 02</span>
+      <div class="day-row reveal reveal-delay-1">
+        <span class="day-num">Days 02–03</span>
         <div class="day-content">
-          <p class="day-title">Half-day Arusha, afternoon to Manyara Ranch</p>
-          <p class="day-desc">Morning in town, then head north into the rift highlands to Manyara Ranch for a more old-Africa rhythm in the field.</p>
+          <p class="day-title">Manyara Ranch</p>
+          <p class="day-desc">Enjoy a relaxed morning with trip orientations and getting to know your guides, before you begin your journey to the Manyara ecosystem, arriving at Dorobo Pioneer Camp on the ranch.</p>
+          <p class="day-desc">You will have two nights and a full day for Manyara activities. The area offers lots of flexibility — walking, game drives, and night drives. Maasai from neighboring communities will be with you in camp, acting as your local guides and hosts. There are options for visiting a nearby Maasai community to see how they live.</p>
+          <p class="day-overnight">Overnight: Dorobo Pioneer Camp · 2 Nights</p>
         </div>
       </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 03</span>
+      <div class="day-row reveal reveal-delay-2">
+        <span class="day-num">Days 04–05</span>
         <div class="day-content">
-          <p class="day-title">Full day Manyara Ranch</p>
-          <p class="day-desc">Walking, wildlife tracking, and time on the ranch — a less curated, on-the-ground experience away from the air-conditioned windows.</p>
+          <p class="day-title">Yaeda Valley &amp; the Hadzabe</p>
+          <p class="day-desc">Make your way out of Manyara and up through the Great Rift Valley, ending in the Yaeda Valley — home of the Hadzabe hunter-gatherers.</p>
+          <p class="day-desc">You will have a full day for Hadza activities. Hadza guides and hosts will be with you in camp, and you can visit one of the nearby Hadza camps to get a glimpse of everyday life — one of the last hunter-gatherer peoples on earth.</p>
+          <p class="day-overnight">Overnight: Dorobo Pioneer Camp · 2 Nights</p>
         </div>
       </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 04</span>
+      <div class="day-row reveal reveal-delay-3">
+        <span class="day-num">Days 06–07</span>
         <div class="day-content">
-          <p class="day-title">Drive to the Yaeda Valley, Hadzabe</p>
-          <p class="day-desc">Cross into the remote Yaeda Valley and spend the afternoon with the Hadzabe, one of the last hunter-gatherer peoples on earth.</p>
+          <p class="day-title">Ngorongoro Highlands</p>
+          <p class="day-desc">After a final morning in the Yaeda Valley, make your way up into the Ngorongoro Highlands. You will enter the Ngorongoro Conservation Area and travel along the rim of the Ngorongoro Crater to your accommodation for the night.</p>
+          <p class="day-desc">You will have two nights and a full day to explore the World Heritage Site — the Ngorongoro Crater — a natural amphitheater teeming with wildlife, including the Big Five.</p>
+          <p class="day-overnight">Overnight: Lionspaw Lodge · 2 Nights</p>
         </div>
       </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 05</span>
-        <div class="day-content">
-          <p class="day-title">Full day with the Hadzabe</p>
-          <p class="day-desc">A rare and extraordinary day living alongside and learning from the Hadzabe community.</p>
-        </div>
-      </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 06</span>
-        <div class="day-content">
-          <p class="day-title">Morning Hadzabe, late morning drive to Ngorongoro</p>
-          <p class="day-desc">A final morning in the Yaeda Valley before transferring to the Ngorongoro highlands.</p>
-        </div>
-      </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 07</span>
-        <div class="day-content">
-          <p class="day-title">Full day Ngorongoro Crater</p>
-          <p class="day-desc">Descend into the world's largest intact volcanic caldera, a natural amphitheater teeming with wildlife including the Big Five.</p>
-        </div>
-      </div>
-      <div class="day-row reveal">
+      <div class="day-row reveal reveal-delay-4">
         <span class="day-num">Day 08</span>
         <div class="day-content">
-          <p class="day-title">Full day game viewing en route to Central Serengeti</p>
-          <p class="day-desc">Leave the crater highlands behind and cross into the Serengeti, with game viewing along the way to Awali Serengeti Camp in the heart of the park.</p>
+          <p class="day-title">Into the Serengeti</p>
+          <p class="day-desc">Drop off the Ngorongoro Highlands and cross the short-grass plains as you make your way into the Serengeti. This will be a full day of wildlife viewing, exploring the diverse habitats and wildlife of the park as you go, arriving at Awali Serengeti Camp in the heart of the Central Serengeti.</p>
+          <p class="day-overnight">Overnight: Awali Serengeti Camp · 1 Night</p>
         </div>
       </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 09</span>
+      <div class="day-row reveal reveal-delay-5">
+        <span class="day-num">Days 09–10</span>
         <div class="day-content">
-          <p class="day-title">Full day game viewing en route to Northern Serengeti</p>
-          <p class="day-desc">Continue north through the Serengeti. Vast skies, infinite plains, and the great migration on the move toward the Mara River.</p>
+          <p class="day-title">Northern Serengeti</p>
+          <p class="day-desc">Continue north through the Serengeti with a full day of wildlife viewing as you make your way toward the Mara River, where you will be based at Esirai Migration Camp for the next two nights.</p>
+          <p class="day-desc">You will have two nights and two full days to explore the Northern Serengeti. During this time of year, the migration of wildebeest, zebra, and gazelle moves through the region toward the Mara River, offering extraordinary wildlife viewing — and the chance to witness dramatic river crossings.</p>
+          <p class="day-overnight">Overnight: Esirai Migration Camp · 2 Nights</p>
         </div>
       </div>
-      <div class="day-row reveal">
-        <span class="day-num">Day 10</span>
-        <div class="day-content">
-          <p class="day-title">Full day Northern Serengeti, Mara River</p>
-          <p class="day-desc">A full day in the Northern Serengeti following the herds and watching for dramatic Mara River crossings.</p>
-        </div>
-      </div>
-      <div class="day-row reveal">
+      <div class="day-row reveal reveal-delay-6">
         <span class="day-num">Day 11</span>
         <div class="day-content">
-          <p class="day-title">Fly to Arusha, international departure</p>
-          <p class="day-desc">Morning flight back to Arusha. Day room and farewell lunch at Tumbili Lodge before your international connection home.</p>
+          <p class="day-title">Homeward</p>
+          <p class="day-desc">You will have a last couple of hours of wildlife viewing before catching a late-morning flight from the Serengeti back to Arusha. In Arusha, a driver will be waiting to pick you up and transfer you to Tumbili Lodge, where you will have a room to repack and freshen up. After lunch, you will be transferred to the international airport to catch your departing flight home.</p>
+          <p class="day-overnight">Day Room &amp; Lunch: Tumbili Lodge</p>
         </div>
       </div>
     </div>
