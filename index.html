@@ -1629,6 +1629,66 @@
       color: var(--text-dark);
       opacity: 0.5;
     }
+    #custom-itinerary .custom-steps {
+      max-width: 1280px;
+      margin: 0 auto 64px;
+      padding: 0 64px;
+    }
+    #custom-itinerary .custom-steps-kicker {
+      font-family: 'Chainprinter', monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 24px;
+    }
+    #custom-itinerary .custom-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid rgba(26, 26, 20, 0.12);
+    }
+    #custom-itinerary .custom-step {
+      padding: 28px 24px 0;
+      border-left: 1px solid rgba(26, 26, 20, 0.12);
+    }
+    #custom-itinerary .custom-step:first-child {
+      border-left: none;
+      padding-left: 0;
+    }
+    #custom-itinerary .custom-step:last-child {
+      padding-right: 0;
+    }
+    #custom-itinerary .custom-step-num {
+      display: block;
+      font-family: 'Chainprinter', monospace;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    #custom-itinerary .custom-step-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+    #custom-itinerary .custom-step-desc {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: rgba(26, 26, 20, 0.55);
+    }
+    #custom-itinerary .custom-step-budget {
+      font-family: 'Chainprinter', monospace;
+      font-size: 0.62rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 14px;
+      line-height: 1.5;
+    }
 
     /* ─── Testimonials ──────────────────────────────── */
     .testimonial-block {
@@ -2065,6 +2125,11 @@
       .about-scrapbook { margin-right: 0; }
       .stats-header { padding: 0 32px; }
       .stats-inner { grid-template-columns: repeat(3, 1fr); padding: 0 32px; }
+      #custom-itinerary .custom-steps { padding: 0 32px; }
+      #custom-itinerary .custom-steps-grid { grid-template-columns: repeat(2, 1fr); }
+      #custom-itinerary .custom-step:nth-child(odd) { border-left: none; padding-left: 0; }
+      #custom-itinerary .custom-step:nth-child(even) { padding-right: 0; }
+      #custom-itinerary .custom-step:nth-child(n+3) { border-top: 1px solid rgba(26, 26, 20, 0.12); padding-top: 28px; }
       .tanzania-header { grid-template-columns: 1fr; gap: 32px; padding: 0 32px 60px; }
       .tanzania-copy { grid-column: 1; }
       /* Don't break #about vertical collage — rules scoped away from .photo-grid--vertical */
@@ -2280,6 +2345,18 @@
       .itinerary-subnote { margin-bottom: 24px; }
       .day-row { column-gap: 16px; grid-template-columns: minmax(96px, 30%) minmax(0, 1fr); }
       .itinerary-days { padding: 0 24px; }
+      #custom-itinerary .custom-steps { padding: 0 24px; margin-bottom: 48px; }
+      #custom-itinerary .custom-steps-grid { grid-template-columns: 1fr; }
+      #custom-itinerary .custom-step {
+        border-left: none;
+        padding-left: 0;
+        padding-right: 0;
+      }
+      #custom-itinerary .custom-step + .custom-step {
+        border-top: 1px solid rgba(26, 26, 20, 0.12);
+        margin-top: 0;
+        padding-top: 28px;
+      }
       .lodge-item.open .lodge-panel { max-height: 460px; }
       .lodge-panel .gallery-photo { height: 260px; }
       .lodge-panel .gallery-track-wrap {
@@ -2843,7 +2920,7 @@
       </div>
       <div class="tanzania-copy">
         <p class="section-desc reveal reveal-delay-2">
-          Not interested in traveling with a group? That is more than fine. Custom trip planning is one of our joys: getting to know you and helping craft an experience around your interests and your pace — that work has its own kind of reward for us. Whether you are on your own, with a partner, or bringing your own group, we are glad to help.
+          Not interested in traveling with a group? That is more than fine. Custom trip planning is one of our joys: getting to know you and helping craft an experience around your interests and your pace — that work has its own kind of reward for us. Whether you are on your own, with a partner, or bringing your own group, we are glad to help — and we will design around your budget, not the other way around.
         </p>
         <div class="custom-cta-wrap reveal reveal-delay-3">
           <a class="custom-cta open-intake-modal" href="#">Start planning your trip</a>
@@ -2862,6 +2939,31 @@
       <div class="stat-item reveal reveal-delay-2">
         <p class="stat-number">1</p>
         <p class="stat-label">Private party focus</p>
+      </div>
+    </div>
+    <div class="custom-steps">
+      <p class="custom-steps-kicker reveal">How it works</p>
+      <div class="custom-steps-grid">
+        <div class="custom-step reveal">
+          <span class="custom-step-num">01</span>
+          <p class="custom-step-title">Share your budget &amp; vision</p>
+          <p class="custom-step-desc">Tell us your timeline, group size, interests, and what you are comfortable spending. Every custom trip starts here — there is no one-size-fits-all price because there is no one-size-fits-all trip.</p>
+        </div>
+        <div class="custom-step reveal reveal-delay-1">
+          <span class="custom-step-num">02</span>
+          <p class="custom-step-title">We design your itinerary</p>
+          <p class="custom-step-desc">Jesse and Trevor craft a route around your priorities — lodges, walking, community time, migration season, pace, and more.</p>
+        </div>
+        <div class="custom-step reveal reveal-delay-2">
+          <span class="custom-step-num">03</span>
+          <p class="custom-step-title">Review and refine together</p>
+          <p class="custom-step-desc">You get a detailed proposal with transparent line items. We adjust until the trip feels right for you and your budget.</p>
+        </div>
+        <div class="custom-step reveal reveal-delay-3">
+          <span class="custom-step-num">04</span>
+          <p class="custom-step-title">Travel with guides you trust</p>
+          <p class="custom-step-desc">Same hands-on guidance as our group expeditions — expert, personal, and rooted in places we know deeply.</p>
+        </div>
       </div>
     </div>
     <div class="photo-grid reveal">
