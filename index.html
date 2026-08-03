@@ -56,6 +56,11 @@
       --text-dark:  #1A1A14;
       --muted:    rgba(240, 230, 211, 0.5);
       --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      --page-gutter: 72px;
+      --section-y: 168px;
+      --section-y-sm: 112px;
+      --block-gap: 96px;
+      --header-to-content: 96px;
     }
 
     /* ─── Reset & Base ───────────────────────────────── */
@@ -339,7 +344,7 @@
       text-shadow: 0 2px 20px rgba(0,0,0,0.45);
     }
     .hero-since {
-      margin: 10px 0 0;
+      margin: 14px 0 0;
       padding: 0;
       font-family: 'Chainprinter', monospace;
       font-size: 0.65rem;
@@ -415,8 +420,8 @@
       line-height: 1.35;
       max-width: 600px;
       width: 100%;
-      margin-top: 36px;
-      margin-bottom: 44px;
+      margin-top: 44px;
+      margin-bottom: 52px;
       padding: 0 clamp(16px, 4vw, 40px);
       text-shadow: 0 2px 18px rgba(0,0,0,0.35);
     }
@@ -424,7 +429,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 14px;
+      gap: 18px;
     }
     .hero-cta-label {
       font-family: 'Roboto', var(--sans);
@@ -513,18 +518,18 @@
     .container {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px;
+      padding: 0 var(--page-gutter);
     }
 
     /* ─── Manifesto ──────────────────────────────────── */
     #manifesto {
       background: var(--deep);
       color: var(--cream);
-      padding: 140px 0;
+      padding: var(--section-y) 0;
       overflow: hidden;
     }
     #manifesto .manifesto-intro {
-      margin-bottom: 8px;
+      margin-bottom: 28px;
     }
     #manifesto .manifesto-intro .section-kicker {
       text-transform: none;
@@ -536,7 +541,7 @@
     .manifesto-inner {
       display: flex;
       flex-direction: column;
-      gap: 28px;
+      gap: 36px;
     }
     .manifesto-label {
       font-family: 'Chainprinter', monospace;
@@ -562,8 +567,8 @@
     .manifesto-values {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      margin-bottom: 40px;
+      gap: 24px;
+      margin-bottom: 56px;
     }
     .manifesto-value-card {
       position: relative;
@@ -601,14 +606,14 @@
     }
     .manifesto-value-text {
       position: absolute;
-      left: 18px;
-      right: 18px;
-      bottom: 18px;
+      left: 28px;
+      right: 28px;
+      bottom: 28px;
       z-index: 1;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
       text-align: center;
     }
     .manifesto-value-label {
@@ -667,7 +672,7 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 100px 80px 100px 80px;
+      padding: 120px 96px;
       background: var(--cream);
       color: var(--text-dark);
     }
@@ -695,7 +700,7 @@
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 24px;
+      margin-bottom: 28px;
     }
     .about-headline {
       font-size: clamp(2.4rem, 3.5vw, 3.6rem);
@@ -703,7 +708,7 @@
       line-height: 1.0;
       letter-spacing: -0.02em;
       color: var(--cream);
-      margin-bottom: 32px;
+      margin-bottom: 36px;
     }
     .about-headline em {
       font-style: inherit;
@@ -716,8 +721,8 @@
       line-height: 0.95;
     }
     #about .about-headline + .section-subline {
-      margin-top: 12px;
-      margin-bottom: 28px;
+      margin-top: 16px;
+      margin-bottom: 36px;
     }
     .about-body {
       font-size: 1.05rem;
@@ -725,7 +730,7 @@
       color: rgba(240, 230, 211, 0.75);
       max-width: 520px;
     }
-    .about-body p + p { margin-top: 20px; }
+    .about-body p + p { margin-top: 24px; }
     .about-scrapbook {
       float: right;
       width: clamp(200px, 28vw, 280px);
@@ -767,9 +772,9 @@
     }
     .about-names {
       display: flex;
-      gap: 40px;
-      margin-top: 48px;
-      padding-top: 40px;
+      gap: 48px;
+      margin-top: 56px;
+      padding-top: 48px;
       border-top: 1px solid rgba(240, 230, 211, 0.15);
     }
     .about-name-title {
@@ -786,7 +791,7 @@
       letter-spacing: -0.01em;
     }
     .about-origin-wrap {
-      margin-top: 28px;
+      margin-top: 36px;
     }
     .about-origin-cta {
       display: inline-flex;
@@ -820,12 +825,12 @@
     /* ─── Stats Bar ──────────────────────────────────── */
     .stats-bar {
       background: var(--olive);
-      padding: 56px 0;
+      padding: 72px 0;
     }
     .stats-header {
       max-width: 1280px;
-      margin: 0 auto 20px;
-      padding: 0 64px;
+      margin: 0 auto 28px;
+      padding: 0 var(--page-gutter);
       font-size: clamp(2rem, 4vw, 3.2rem);
       font-weight: 800;
       letter-spacing: -0.02em;
@@ -838,11 +843,11 @@
       gap: 0;
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px;
+      padding: 0 var(--page-gutter);
     }
     #tanzania .stats-inner,
     #custom-itinerary .stats-inner {
-      margin-bottom: 64px;
+      margin-bottom: var(--block-gap);
     }
     .stat-item {
       text-align: center;
@@ -869,12 +874,12 @@
     /* ─── Tanzania Section ───────────────────────────── */
     #tanzania {
       background: var(--dark);
-      padding: 140px 0 0;
+      padding: var(--section-y) 0;
     }
     .tanzania-header {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px 80px;
+      padding: 0 var(--page-gutter) var(--header-to-content);
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 80px;
@@ -894,7 +899,7 @@
       font-size: 1.05em;
     }
     .section-subline {
-      margin-top: 14px;
+      margin-top: 18px;
       font-size: 1rem;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -906,7 +911,7 @@
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 16px;
+      margin-bottom: 20px;
     }
     .section-desc {
       font-size: 1.05rem;
@@ -918,7 +923,7 @@
       grid-column: 2;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 16px;
       align-self: end;
     }
     .tanzania-copy .section-desc {
@@ -1029,7 +1034,7 @@
       min-height: 100%;
       grid-template-columns: 1fr 1fr;
       grid-template-rows: repeat(6, minmax(110px, 1fr));
-      gap: 6px;
+      gap: 8px;
     }
     .photo-grid--vertical .photo-tile:first-child {
       grid-column: 1 / 3;
@@ -1056,12 +1061,12 @@
     #itinerary {
       background: var(--cream);
       color: var(--text-dark);
-      padding: 140px 0;
+      padding: var(--section-y) 0;
     }
     .itinerary-header {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px 80px;
+      padding: 0 var(--page-gutter) var(--header-to-content);
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 80px;
@@ -1086,7 +1091,7 @@
       align-self: end;
     }
     .itinerary-subnote {
-      margin-top: 14px;
+      margin-top: 18px;
       font-size: 0.82rem;
       letter-spacing: 0.04em;
       text-transform: uppercase;
@@ -1098,14 +1103,14 @@
     .itinerary-days {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px;
+      padding: 0 var(--page-gutter);
     }
     .day-row {
       display: grid;
       grid-template-columns: minmax(160px, 22%) minmax(0, 1fr);
-      gap: 40px;
+      gap: 48px;
       border-top: 1px solid rgba(26, 26, 20, 0.12);
-      padding: 28px 0;
+      padding: 40px 0;
       align-items: start;
     }
     .day-row:last-child { border-bottom: 1px solid rgba(26, 26, 20, 0.12); }
@@ -1124,27 +1129,27 @@
       font-size: 1.1rem;
       font-weight: 700;
       color: var(--text-dark);
-      margin-bottom: 4px;
+      margin-bottom: 8px;
       letter-spacing: -0.01em;
     }
     .day-desc {
       font-size: 0.9rem;
       color: rgba(26, 26, 20, 0.55);
-      line-height: 1.5;
+      line-height: 1.55;
     }
-    .day-desc + .day-desc { margin-top: 12px; }
+    .day-desc + .day-desc { margin-top: 14px; }
     .day-overnight {
       font-family: 'Chainprinter', monospace;
       font-size: 0.62rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-top: 16px;
+      margin-top: 20px;
     }
     .day-note {
       font-size: 0.82rem;
       color: rgba(26, 26, 20, 0.45);
-      margin-top: 8px;
+      margin-top: 12px;
       line-height: 1.5;
     }
     .day-note a {
@@ -1158,7 +1163,7 @@
     .gallery-meta {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 28px 64px 18px;
+      padding: 36px var(--page-gutter) 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1190,9 +1195,9 @@
     }
     .gallery-track {
       display: flex;
-      gap: 3px;
+      gap: 4px;
       overflow-x: auto;
-      padding: 0 64px 48px;
+      padding: 0 var(--page-gutter) 56px;
       scrollbar-width: none;
       -ms-overflow-style: none;
       cursor: grab;
@@ -1218,8 +1223,8 @@
     /* Lodges highlight */
     .lodges-label {
       max-width: 1280px;
-      margin: 64px auto 18px;
-      padding: 0 64px;
+      margin: 80px auto 24px;
+      padding: 0 var(--page-gutter);
       font-family: 'Chainprinter', monospace;
       font-size: 1rem;
       letter-spacing: 0.2em;
@@ -1229,15 +1234,15 @@
     .lodges-grid {
       max-width: 1280px;
       margin: 0 auto 0;
-      padding: 0 64px;
+      padding: 0 var(--page-gutter);
       display: grid;
       grid-template-columns: repeat(5, 1fr);
-      gap: 2px;
+      gap: 4px;
     }
     .lodge-item { display: contents; }
     .lodge-card {
       background: var(--olive);
-      padding: 36px 32px 28px;
+      padding: 44px 36px 36px;
       color: var(--cream);
       cursor: pointer;
       user-select: none;
@@ -1266,20 +1271,20 @@
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: rgba(240, 230, 211, 0.5);
-      margin-bottom: 12px;
+      margin-bottom: 16px;
     }
     .lodge-name {
       font-size: 1.15rem;
       font-weight: 800;
       line-height: 1.2;
       letter-spacing: -0.01em;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     .lodge-region {
       font-size: 0.8rem;
       color: var(--gold);
       letter-spacing: 0.08em;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
     .lodge-toggle {
       display: flex;
@@ -1312,22 +1317,22 @@
       border-top: 1px solid rgba(240, 230, 211, 0.07);
     }
     .lodge-item.open .lodge-panel { max-height: 700px; }
-    .lodge-panel .gallery-meta { padding: 20px 24px 12px; }
-    .lodge-panel .gallery-track { padding: 0 24px 36px; }
+    .lodge-panel .gallery-meta { padding: 28px 28px 16px; }
+    .lodge-panel .gallery-track { padding: 0 28px 44px; }
     .lodge-panel .gallery-photo { height: 320px; }
 
     /* ─── Pricing ────────────────────────────────────── */
     #pricing {
       background: var(--deep);
-      padding: 140px 0;
+      padding: var(--section-y) 0;
     }
     .pricing-inner {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px;
+      padding: 0 var(--page-gutter);
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 100px;
+      gap: 112px;
       align-items: center;
     }
     .pricing-eyebrow {
@@ -1336,7 +1341,7 @@
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
     .pricing-title {
       font-size: clamp(2.4rem, 4vw, 4rem);
@@ -1344,7 +1349,7 @@
       line-height: 0.95;
       color: var(--cream);
       letter-spacing: -0.02em;
-      margin-bottom: 32px;
+      margin-bottom: 36px;
     }
     .pricing-title em {
       font-style: inherit;
@@ -1355,14 +1360,14 @@
       font-size: 1rem;
       line-height: 1.7;
       color: rgba(240, 230, 211, 0.6);
-      margin-bottom: 40px;
+      margin-bottom: 48px;
     }
     .pricing-includes {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      margin-bottom: 30px;
+      gap: 16px;
+      margin-bottom: 36px;
     }
     .pricing-includes li {
       display: flex;
@@ -1393,13 +1398,13 @@
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: rgba(240, 230, 211, 0.62);
-      margin-bottom: 12px;
+      margin-bottom: 16px;
     }
     .pricing-excludes {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 16px;
     }
     .pricing-excludes li {
       display: flex;
@@ -1425,13 +1430,13 @@
     .pricing-right {
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 28px;
     }
     .price-card {
       background: rgba(240, 230, 211, 0.04);
       border: 1px solid rgba(240, 230, 211, 0.1);
       border-radius: 16px;
-      padding: 48px;
+      padding: 56px;
       position: relative;
       overflow: hidden;
     }
@@ -1463,7 +1468,7 @@
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 16px;
+      margin-bottom: 20px;
     }
     .price-trip-name {
       font-size: 1.5rem;
@@ -1491,7 +1496,7 @@
     .price-dates {
       font-size: 0.85rem;
       color: rgba(240, 230, 211, 0.5);
-      margin-bottom: 32px;
+      margin-bottom: 40px;
     }
     .price-amount {
       display: flex;
@@ -1514,7 +1519,7 @@
     .price-per {
       font-size: 0.85rem;
       color: rgba(240, 230, 211, 0.5);
-      margin-bottom: 32px;
+      margin-bottom: 40px;
     }
     .price-cta {
       display: inline-flex;
@@ -1559,7 +1564,7 @@
     #custom-itinerary {
       background: var(--cream);
       color: var(--text-dark);
-      padding: 140px 0;
+      padding: var(--section-y) 0;
     }
     #custom-itinerary .section-title {
       color: var(--text-dark);
@@ -1580,7 +1585,7 @@
       color: rgba(26, 26, 20, 0.45);
     }
     #custom-itinerary .custom-cta-wrap {
-      margin-top: 8px;
+      margin-top: 16px;
     }
     #custom-itinerary .custom-cta {
       display: inline-flex;
@@ -1631,8 +1636,8 @@
     }
     #custom-itinerary .custom-steps {
       max-width: 1280px;
-      margin: 0 auto 64px;
-      padding: 0 64px;
+      margin: 0 auto var(--block-gap);
+      padding: 0 var(--page-gutter);
     }
     #custom-itinerary .custom-steps-kicker {
       font-family: 'Chainprinter', monospace;
@@ -1640,7 +1645,7 @@
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 24px;
+      margin-bottom: 32px;
     }
     #custom-itinerary .custom-steps-grid {
       display: grid;
@@ -1648,7 +1653,7 @@
       border-top: 1px solid rgba(26, 26, 20, 0.12);
     }
     #custom-itinerary .custom-step {
-      padding: 28px 24px 0;
+      padding: 36px 28px 0;
       border-left: 1px solid rgba(26, 26, 20, 0.12);
     }
     #custom-itinerary .custom-step:first-child {
@@ -1665,19 +1670,19 @@
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 12px;
+      margin-bottom: 16px;
     }
     #custom-itinerary .custom-step-title {
       font-size: 1.05rem;
       font-weight: 700;
       color: var(--text-dark);
       letter-spacing: -0.01em;
-      margin-bottom: 10px;
+      margin-bottom: 14px;
       line-height: 1.25;
     }
     #custom-itinerary .custom-step-desc {
       font-size: 0.9rem;
-      line-height: 1.55;
+      line-height: 1.6;
       color: rgba(26, 26, 20, 0.55);
     }
     #custom-itinerary .custom-step-budget {
@@ -1686,13 +1691,13 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-top: 14px;
+      margin-top: 18px;
       line-height: 1.5;
     }
 
     /* ─── Testimonials ──────────────────────────────── */
     .testimonial-block {
-      padding: 72px 64px 88px;
+      padding: 88px var(--page-gutter) 0;
       max-width: 860px;
       margin: 0 auto;
       text-align: center;
@@ -1730,14 +1735,14 @@
       line-height: 1.8;
       color: rgba(240, 230, 211, 0.82);
       font-style: italic;
-      margin-bottom: 36px;
+      margin-bottom: 44px;
     }
     .testimonial-divider {
       width: 36px;
       height: 1px;
       background: var(--gold);
       opacity: 0.55;
-      margin: 0 auto 20px;
+      margin: 0 auto 24px;
     }
     .testimonial-attr {
       font-family: 'Chainprinter', monospace;
@@ -1751,15 +1756,15 @@
     /* ─── Contact ────────────────────────────────────── */
     #contact {
       background: var(--olive);
-      padding: 120px 0;
+      padding: var(--section-y) 0;
     }
     .contact-inner {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px;
+      padding: 0 var(--page-gutter);
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 100px;
+      gap: 112px;
       align-items: center;
     }
     .contact-title {
@@ -1768,7 +1773,7 @@
       line-height: 0.95;
       letter-spacing: -0.02em;
       color: var(--cream);
-      margin-bottom: 24px;
+      margin-bottom: 28px;
     }
     .contact-title em {
       font-style: normal;
@@ -1779,17 +1784,17 @@
       font-size: 1rem;
       line-height: 1.7;
       color: rgba(240, 230, 211, 0.65);
-      margin-bottom: 40px;
+      margin-bottom: 48px;
     }
     .contact-detail {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 20px;
     }
     .contact-item {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 18px;
       font-size: 0.9rem;
       color: rgba(240, 230, 211, 0.7);
     }
@@ -1806,13 +1811,13 @@
     .contact-form {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 20px;
     }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     .form-group {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
     }
     .form-group label {
       font-size: 0.72rem;
@@ -2035,21 +2040,21 @@
     /* ─── Footer ─────────────────────────────────────── */
     footer {
       background: var(--dark);
-      padding: 64px 0 40px;
+      padding: 80px 0 52px;
       border-top: 1px solid rgba(240, 230, 211, 0.08);
     }
     .footer-inner {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 64px;
+      padding: 0 var(--page-gutter);
     }
     .footer-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 48px;
+      padding-bottom: 56px;
       border-bottom: 1px solid rgba(240, 230, 211, 0.08);
-      margin-bottom: 40px;
+      margin-bottom: 48px;
     }
     .footer-logo img {
       height: 52px;
@@ -2104,12 +2109,18 @@
       .lodges-grid { grid-template-columns: repeat(3, 1fr); }
     }
     @media (max-width: 1024px) {
+      :root {
+        --page-gutter: 40px;
+        --section-y: 120px;
+        --block-gap: 72px;
+        --header-to-content: 72px;
+      }
       nav { padding: 24px 32px; }
       nav.scrolled { padding: 14px 32px; }
       .nav-links { gap: 24px; }
       .nav-cta-text-full { display: none; }
       .nav-cta-text-short { display: inline; }
-      .container { padding: 0 32px; }
+      .container { padding: 0 var(--page-gutter); }
       .hero-content { padding: 0 clamp(32px, 6vw, 72px) 60px; }
       .about-grid { grid-template-columns: 1fr; }
       /* About collage: give the strip room; desktop masonry is preserved below */
@@ -2121,16 +2132,16 @@
         height: clamp(520px, 62vh, 780px);
         min-height: clamp(520px, 62vh, 780px);
       }
-      .about-text-side { padding: 64px 40px; }
+      .about-text-side { padding: 80px 48px; }
       .about-scrapbook { margin-right: 0; }
-      .stats-header { padding: 0 32px; }
-      .stats-inner { grid-template-columns: repeat(3, 1fr); padding: 0 32px; }
-      #custom-itinerary .custom-steps { padding: 0 32px; }
+      .stats-header { padding: 0 var(--page-gutter); }
+      .stats-inner { grid-template-columns: repeat(3, 1fr); padding: 0 var(--page-gutter); }
+      #custom-itinerary .custom-steps { padding: 0 var(--page-gutter); }
       #custom-itinerary .custom-steps-grid { grid-template-columns: repeat(2, 1fr); }
       #custom-itinerary .custom-step:nth-child(odd) { border-left: none; padding-left: 0; }
       #custom-itinerary .custom-step:nth-child(even) { padding-right: 0; }
-      #custom-itinerary .custom-step:nth-child(n+3) { border-top: 1px solid rgba(26, 26, 20, 0.12); padding-top: 28px; }
-      .tanzania-header { grid-template-columns: 1fr; gap: 32px; padding: 0 32px 60px; }
+      #custom-itinerary .custom-step:nth-child(n+3) { border-top: 1px solid rgba(26, 26, 20, 0.12); padding-top: 36px; }
+      .tanzania-header { grid-template-columns: 1fr; gap: 40px; padding: 0 var(--page-gutter) var(--header-to-content); }
       .tanzania-copy { grid-column: 1; }
       /* Don't break #about vertical collage — rules scoped away from .photo-grid--vertical */
       .photo-grid:not(.photo-grid--vertical) {
@@ -2146,9 +2157,9 @@
         grid-column: auto;
         grid-row: auto;
       }
-      .itinerary-header { grid-template-columns: 1fr; gap: 32px; padding: 0 32px 60px; }
-      .itinerary-days { padding: 0 32px; }
-      .day-row { grid-template-columns: minmax(112px, 26%) minmax(0, 1fr); gap: 24px; }
+      .itinerary-header { grid-template-columns: 1fr; gap: 40px; padding: 0 var(--page-gutter) var(--header-to-content); }
+      .itinerary-days { padding: 0 var(--page-gutter); }
+      .day-row { grid-template-columns: minmax(112px, 26%) minmax(0, 1fr); gap: 28px; padding: 36px 0; }
       .day-content { max-width: none; }
       .lodge-item { display: flex; flex-direction: column; min-width: 0; }
       .lodge-panel {
@@ -2159,12 +2170,12 @@
       }
       .lodge-item.open .lodge-panel { max-height: 520px; }
       .lodge-panel .gallery-photo { height: 300px; }
-      .lodges-label { padding: 0 32px; }
-      .lodges-grid { grid-template-columns: 1fr; padding: 0 32px; }
-      .pricing-inner { grid-template-columns: 1fr; gap: 60px; padding: 0 32px; }
-      .contact-inner { grid-template-columns: 1fr; gap: 60px; padding: 0 32px; }
+      .lodges-label { padding: 0 var(--page-gutter); }
+      .lodges-grid { grid-template-columns: 1fr; padding: 0 var(--page-gutter); }
+      .pricing-inner { grid-template-columns: 1fr; gap: 72px; padding: 0 var(--page-gutter); }
+      .contact-inner { grid-template-columns: 1fr; gap: 72px; padding: 0 var(--page-gutter); }
       .form-row { grid-template-columns: 1fr; }
-      .footer-inner { padding: 0 32px; }
+      .footer-inner { padding: 0 var(--page-gutter); }
       .footer-top { flex-direction: column; gap: 32px; text-align: center; }
       .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
     }
@@ -2196,6 +2207,12 @@
       .nav-links { margin-right: auto; }
     }
     @media (max-width: 640px) {
+      :root {
+        --page-gutter: 24px;
+        --section-y: 96px;
+        --block-gap: 56px;
+        --header-to-content: 56px;
+      }
       nav { padding: 12px 16px; }
       nav.scrolled { padding: 10px 16px; }
       .nav-logo {
@@ -2291,13 +2308,14 @@
       .hero-year { font-size: 1.1rem; }
       .hero-emblem { width: clamp(100px, 27vw, 140px); height: clamp(100px, 27vw, 140px); }
       .hero-since { font-size: 0.6rem; margin-top: 10px; }
-      .hero-tagline { font-size: 1rem; letter-spacing: 0.1em; line-height: 1.45; }
+      .hero-tagline { font-size: 1rem; letter-spacing: 0.1em; line-height: 1.45; margin-top: 32px; margin-bottom: 40px; }
       .hero-cta-break { display: block; }
-      .manifesto-values { grid-template-columns: 1fr; }
+      .manifesto-values { grid-template-columns: 1fr; gap: 16px; }
       .manifesto-value-card { min-height: 300px; }
       .manifesto-value-title { font-size: clamp(0.95rem, 2.4vw + 0.65rem, 1.22rem); }
-      .stats-header { padding: 0 24px; margin-bottom: 14px; }
-      .stats-inner { grid-template-columns: 1fr; gap: 32px; }
+      .stats-header { padding: 0 var(--page-gutter); margin-bottom: 20px; }
+      .stats-inner { grid-template-columns: 1fr; gap: 36px; }
+      .about-text-side { padding: 64px 28px; }
       .about-scrapbook {
         float: none;
         width: min(270px, 76%);
@@ -2306,9 +2324,11 @@
       }
       .about-names {
         flex-direction: column;
-        gap: 20px;
+        gap: 24px;
+        margin-top: 44px;
+        padding-top: 36px;
       }
-      .stat-item + .stat-item { border-left: none; border-top: 1px solid rgba(240, 230, 211, 0.15); padding-top: 32px; }
+      .stat-item + .stat-item { border-left: none; border-top: 1px solid rgba(240, 230, 211, 0.15); padding-top: 36px; }
       #custom-itinerary .stat-item + .stat-item { border-top: 1px solid rgba(26, 26, 20, 0.12); }
       /* Stack: road, giraffe, Kili — keep 2nd tile (summit) anchored at bottom of strip */
       #custom-itinerary .photo-grid .photo-tile:nth-child(1) { order: 1; }
@@ -2340,12 +2360,12 @@
         grid-row: auto;
       }
       .lodges-grid { grid-template-columns: 1fr; }
-      #manifesto, #itinerary, #pricing, #custom-itinerary, #contact { padding: 80px 0; }
-      .manifesto-inner, .itinerary-header, .pricing-inner, .contact-inner { padding: 0 24px; }
-      .itinerary-subnote { margin-bottom: 24px; }
-      .day-row { column-gap: 16px; grid-template-columns: minmax(96px, 30%) minmax(0, 1fr); }
-      .itinerary-days { padding: 0 24px; }
-      #custom-itinerary .custom-steps { padding: 0 24px; margin-bottom: 48px; }
+      #manifesto, #itinerary, #pricing, #custom-itinerary, #contact { padding: var(--section-y) 0; }
+      .manifesto-inner, .itinerary-header, .pricing-inner, .contact-inner { padding-left: var(--page-gutter); padding-right: var(--page-gutter); }
+      .itinerary-subnote { margin-bottom: 28px; }
+      .day-row { column-gap: 16px; grid-template-columns: minmax(96px, 30%) minmax(0, 1fr); padding: 32px 0; }
+      .itinerary-days { padding: 0 var(--page-gutter); }
+      #custom-itinerary .custom-steps { padding: 0 var(--page-gutter); margin-bottom: var(--block-gap); }
       #custom-itinerary .custom-steps-grid { grid-template-columns: 1fr; }
       #custom-itinerary .custom-step {
         border-left: none;
@@ -2355,7 +2375,7 @@
       #custom-itinerary .custom-step + .custom-step {
         border-top: 1px solid rgba(26, 26, 20, 0.12);
         margin-top: 0;
-        padding-top: 28px;
+        padding-top: 32px;
       }
       .lodge-item.open .lodge-panel { max-height: 460px; }
       .lodge-panel .gallery-photo { height: 260px; }
@@ -2365,16 +2385,18 @@
       }
       .lodge-panel .gallery-track { padding: 0 0 28px; }
       .gallery-hint { display: none; }
-      .testimonial-block { padding: 52px 24px 64px; }
+      .price-card { padding: 40px 28px; }
+      .testimonial-block { padding: 64px var(--page-gutter) 0; }
       .testimonial-blockquote .testimonial-quote::before,
       .testimonial-blockquote .testimonial-quote::after {
         font-size: clamp(2rem, 8.5vw, 3.35rem);
       }
-      .lodges-label { padding: 0 24px; margin: 40px auto 14px; }
+      .lodges-label { padding: 0 var(--page-gutter); margin: 56px auto 20px; }
       .lodges-grid { padding: 0 0px; margin-top: 0; }
-      .tanzania-header { padding: 0 24px 48px; }
-      .footer-inner { padding: 0 24px; }
+      .tanzania-header { padding: 0 var(--page-gutter) var(--header-to-content); }
+      .footer-inner { padding: 0 var(--page-gutter); }
       .footer-links { flex-wrap: wrap; justify-content: center; gap: 20px; }
+      footer { padding: 64px 0 40px; }
       .intake-modal { padding: 12px; }
       .intake-modal-body { padding: 0; }
       .intake-grid { grid-template-columns: 1fr; }
